@@ -8,8 +8,6 @@ import Toolstack from "./Toolstack";
 
 function About() {
   return (
-    <>
-      {" "}
       <Container fluid className="about-section">
         <Container>
           <Row style={{ justifyContent: "center", padding: "10px" }}>
@@ -22,7 +20,7 @@ function About() {
               }}
             >
               <h1 style={{ fontSize: "2.1em", paddingBottom: "20px" }}>
-                <strong className="purple">Conóceme</strong>
+                <strong className="purple">Conocéme</strong>
               </h1>
               <Aboutcard />
             </Col>
@@ -48,7 +46,6 @@ function About() {
           <Github />
         </Container>
       </Container>
-    </>
   );
 }
 

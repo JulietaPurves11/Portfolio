@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import homeLogo from "../../Assets/hero-img-jp.png";
+import homePhoto from "../../Assets/foto-home-jp.jpeg";
 import Home2 from "./Home2";
 import Type from "./Type";
 import { AiFillGithub, AiFillMail } from "react-icons/ai";
@@ -37,22 +37,20 @@ function Home() {
                 <strong className="main-name"> JULIETA PURVES</strong>
               </h1>
 
-              <div style={{ padding: 50, textAlign: "left" }}>
+              <div className="home-typewriter">
                 <Type />
               </div>
               <p className="home-tagline">
-                Construyo interfaces web modernas, eficientes y concebidas
-                desde una perspectiva Mobile-First con el ecosistema de
-                JavaScript y TypeScript.
+                Desarrollo soluciones Full Stack mobile-first y cuido su calidad
+                con pruebas y atención a cada detalle.
               </p>
             </Col>
 
-            <Col md={5} style={{ paddingBottom: 20 }}>
+            <Col md={5} className="home-hero-image">
               <img
-                src={homeLogo}
-                alt="home pic"
-                className="img-fluid"
-                style={{ maxHeight: "450px" }}
+                src={homePhoto}
+                alt="Julieta Purves al aire libre"
+                className="img-fluid home-hero-photo"
               />
             </Col>
           </Row>

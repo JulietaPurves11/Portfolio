@@ -7,43 +7,37 @@ function AboutCard() {
     <Card className="quote-card-view">
       <Card.Body>
         <blockquote className="blockquote mb-0">
-          <p style={{ textAlign: "justify" }}>
-            Soy <span className="purple">Julieta Purves</span>, estudiante de la
-            Licenciatura en Informática (UNO) y Full Stack Developer graduada de
-            Henry.
-            <br />
-            Mi parte favorita de programar es ver cómo cobra vida un diseño desde
-            cero y lograr que el resultado final supere lo que imaginé en mi
-            cabeza. Me motiva cuidar cada detalle visual, escribir código limpio
-            y aprender constantemente nuevas tecnologías.
-            <br />
-            <ul>
+          <p className="about-intro">
+            Soy Julieta Purves, desarrolladora Full Stack y estudiante de la
+            Licenciatura en Informática en la UNO. Me gusta construir
+            aplicaciones web mobile-first que resuelvan problemas reales,
+            cuidando tanto la interfaz como la lógica del backend y la calidad
+            del producto.
+          </p>
+          <p className="about-intro">
+            Trabajo con enfoque práctico, pruebas funcionales y documentación
+            clara para detectar errores antes de llegar a producción.
+          </p>
+          <ul className="about-activity-list">
             <li className="about-activity">
-              <ImPointRight /> experiencia de usuario y estética visual
+              <ImPointRight /> Interfaces responsive y mobile-first
             </li>
             <li className="about-activity">
-              <ImPointRight /> código limpio y componentes reutilizables
+              <ImPointRight /> Desarrollo full stack y APIs mantenibles
             </li>
             <li className="about-activity">
-              <ImPointRight /> aprendizaje constante y curiosidad técnica
+              <ImPointRight /> Testing, validación y calidad de software
             </li>
           </ul>
-            Fuera de la pantalla:
-            <br />
-            Cuando no estoy escribiendo código o estudiando, me vas a encontrar
-            mateando al sol, viendo series o películas, jugando en la compu,
-            cocinando algún postre, leyendo o saliendo a pasear y conocer
-            lugares nuevos. Creo en el equilibrio entre enfocarme al 100% en mis
-            proyectos y disfrutar de las pequeñas cosas.
+          <p className="about-intro">
+            Fuera del código, me recarga matear al sol, cocinar algo rico, leer,
+            viciar un rato y conocer lugares nuevos.
           </p>
-
-          
-
-          <p style={{ color: "rgb(155 126 172)" }}>
-            "Diseño con ojo crítico, programo con curiosidad y disfruto el
-            proceso."
+          <p className="about-quote">
+            “Construyo con criterio, pruebo con detalle y mejoro en cada
+            iteración.”
           </p>
-          <footer className="blockquote-footer">Julieta Purves</footer>
+          <footer className="blockquote-footer">— Julieta Purves</footer>
         </blockquote>
       </Card.Body>
     </Card>

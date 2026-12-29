@@ -224,6 +224,16 @@ button:focus,
   padding-top: 80px !important;
 }
 
+.home-typewriter {
+  padding: 50px;
+  text-align: left;
+}
+
+.home-hero-image {
+  padding-bottom: 20px;
+  text-align: center;
+}
+
 .heading {
   padding-left: 50px !important;
   font-size: 2.4em !important;
@@ -270,11 +280,6 @@ button:focus,
   }
 }
 
-.myAvtar {
-  justify-content: center !important;
-  padding-top: 9em !important;
-}
-
 .home-about-section {
   position: relative;
   padding: 70px 0 !important;
@@ -292,6 +297,17 @@ button:focus,
   font-size: 1.1em !important;
   line-height: 1.8;
   text-align: left;
+}
+
+.home-hero-photo {
+  width: min(100%, 340px);
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top;
+  border: 5px solid var(--surface);
+  border-radius: 1.5rem;
+  box-shadow: 0 12px 30px rgba(17, 24, 39, 0.2);
+  filter: contrast(1.05) saturate(1.04);
 }
 
 .home-about-social {
@@ -406,6 +422,71 @@ button:focus,
   box-shadow: var(--shadow) !important;
 }
 
+.project-preview-trigger {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  color: #ffffff;
+  text-align: left;
+  background: #111827;
+  border: 0;
+  cursor: zoom-in;
+}
+
+.project-preview-trigger .card-img-top {
+  display: block;
+  width: 100%;
+  height: 230px;
+  padding: 0 !important;
+  object-fit: cover;
+  opacity: 1 !important;
+  transition: transform 0.25s ease;
+}
+
+.project-preview-trigger:hover .card-img-top,
+.project-preview-trigger:focus-visible .card-img-top {
+  transform: scale(1.025);
+}
+
+.project-preview-trigger span {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  padding: 0.4rem 0.7rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: rgba(17, 24, 39, 0.82);
+  border-radius: 999px;
+}
+
+.project-detail {
+  margin-bottom: 0.65rem;
+  font-size: 0.92rem;
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: 1rem;
+}
+
+.project-preview-modal-body {
+  padding: 0.5rem;
+  background: #111827;
+}
+
+.project-preview-modal-body img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 78vh;
+  object-fit: contain;
+}
+
 .card-img-top {
   padding: 20px !important;
   border-radius: 1rem !important;
@@ -476,13 +557,35 @@ button:focus,
   list-style: none !important;
 }
 
+.about-intro {
+  text-align: justify;
+}
+
+.about-activity-list {
+  padding-left: 0;
+  margin-bottom: 1rem;
+}
+
+.project-repo-note {
+  padding: 0.45rem 0.8rem;
+  color: var(--primary);
+  font-size: 0.9rem;
+  font-weight: 600;
+  background: var(--surface-soft);
+  border: 1px solid var(--primary-soft);
+  border-radius: 999px;
+}
+
 .tech-icons {
   display: flex !important;
   align-self: center !important;
   justify-content: center !important;
-  width: fit-content !important;
-  margin: 12px !important;
-  padding: 10px 18px !important;
+  flex: 0 1 auto !important;
+  width: auto !important;
+  max-width: calc(100% - 12px);
+  margin: 6px !important;
+  padding: 10px 12px !important;
+  box-sizing: border-box;
   color: var(--text) !important;
   font-size: 1rem !important;
   text-align: center !important;
@@ -504,8 +607,28 @@ button:focus,
 .tech-icons-text {
   display: flex;
   align-items: center;
+  min-width: 0;
   margin-left: 10px;
   color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.tech-icons-text-only {
+  margin-left: 0;
+}
+
+.about-quote {
+  color: var(--primary) !important;
+  font-weight: 600;
+  text-align: left;
+}
+
+.projects-more-link {
+  margin-bottom: 1.5rem;
+}
+
+.projects-more-link a {
+  font-weight: 700;
 }
 
 .tech-icon-images {
@@ -516,81 +639,6 @@ button:focus,
 .resume {
   justify-content: center;
   padding: 50px 0;
-}
-
-/* Avatar easter egg */
-.avatar-trigger {
-  position: relative;
-  display: block;
-  padding: 0;
-  background: transparent;
-  border: 0;
-  cursor: pointer;
-}
-
-.avatar-trigger:focus-visible {
-  border-radius: 1rem;
-}
-
-.avatar-celebrating {
-  animation: avatar-celebration 1.5s ease both;
-}
-
-.avatar-hearts {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-}
-
-.avatar-hearts span {
-  position: absolute;
-  color: var(--primary-bright);
-  font-size: 1.4rem;
-  text-shadow: 0 2px 8px rgba(236, 72, 153, 0.35);
-  animation: heart-float 1.5s ease-out forwards;
-}
-
-.avatar-hearts span:nth-child(1) {
-  left: 8%;
-  top: 40%;
-}
-
-.avatar-hearts span:nth-child(2) {
-  left: 28%;
-  top: 12%;
-  animation-delay: 0.08s;
-}
-
-.avatar-hearts span:nth-child(3) {
-  right: 12%;
-  top: 30%;
-  animation-delay: 0.16s;
-}
-
-.avatar-hearts span:nth-child(4) {
-  right: 28%;
-  bottom: 12%;
-  animation-delay: 0.24s;
-}
-
-@keyframes avatar-celebration {
-  0%, 100% { transform: scale(1) rotate(0); }
-  35% { transform: scale(1.04) rotate(-2deg); }
-  70% { transform: scale(1.04) rotate(2deg); }
-}
-
-@keyframes heart-float {
-  0% {
-    opacity: 0;
-    transform: translateY(15px) scale(0.6) rotate(-10deg);
-  }
-  25% {
-    opacity: 1;
-  }
-  100% {
-    opacity: 0;
-    transform: translateY(-55px) scale(1.1) rotate(10deg);
-  }
 }
 
 /* Developer terminal */
@@ -682,8 +730,41 @@ button:focus,
 }
 
 @media (max-width: 767px) {
-  .myAvtar {
-    padding: 2em 0 !important;
+  .home-header {
+    padding-top: 2rem !important;
+    text-align: center;
+  }
+
+  .home-typewriter {
+    min-height: 4rem;
+    padding: 1.5rem 0.5rem 1rem;
+    text-align: center;
+  }
+
+  .Typewriter__wrapper {
+    position: relative !important;
+    display: inline-block;
+    font-size: 1.25em !important;
+  }
+
+  .home-tagline,
+  .home-about-body,
+  .about-intro {
+    text-align: center;
+  }
+
+  .home-tagline {
+    max-width: 36rem;
+    margin: 0 auto;
+  }
+
+  .home-about-body {
+    padding-top: 2rem;
+  }
+
+  .home-hero-photo {
+    width: min(100%, 300px);
+    margin-inline: auto;
   }
 
   .home-about-description {
@@ -700,6 +781,10 @@ button:focus,
 
   .project-card {
     padding: 25px 12px !important;
+  }
+
+  .project-preview-trigger .card-img-top {
+    height: 190px;
   }
 }
 
